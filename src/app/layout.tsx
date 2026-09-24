@@ -35,10 +35,6 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${plexSans.variable} ${plexMono.variable}`}>
       <head>
-        {/* Self-hosted in /public (see README) — devicon.min.css references its font
-            files via relative paths, which only resolve correctly when linked as a
-            static asset like this, not imported through the bundler. */}
-        {/* eslint-disable-next-line @next/next/no-css-tags */}
         <link rel="stylesheet" href="/devicon/devicon.min.css" />
       </head>
       <body>{children}</body>
