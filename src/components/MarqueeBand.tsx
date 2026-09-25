@@ -1,7 +1,6 @@
 import { Fragment } from "react";
 
-const WORDS = ["REACT", "NEXT.JS", "TYPESCRIPT", "NESTJS", "POSTGRESQL", "NETWORKING", "SECURITY"];
-
+const WORDS = ["JAVASCRIPT", "REACT", "NEXT.JS", "TYPESCRIPT", "NESTJS", "EXPRESS", "POSTGRESQL", "MYSQL", "PRISMA", "TYPEORM", "DOCKER", "NETWORK", "SECURITY"];
 export function MarqueeBand() {
   // rendered twice back to back so the -50% translateX loop is seamless
   const track = [...WORDS, ...WORDS];

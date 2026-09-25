@@ -1,6 +1,6 @@
-import { roadmap } from "@/data/roadmap";
+import { roadmap, type RoadmapPhase } from "@/data/roadmap";
 
-const PHASE_ICON_PATHS: Record<string, string> = {
+const PHASE_ICON_PATHS: Record<RoadmapPhase["icon"], string> = {
   frontend: '<path d="M8 6 3 12l5 6M16 6l5 6-5 6"/>',
   backend:
     '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6"/>',
@@ -12,13 +12,13 @@ export function Roadmap() {
   return (
     <section id="roadmap" data-layer="THE DIVE PLAN">
       <p className="layer-eyebrow">
-        THE DIVE PLAN <span className="tag">FROM نقشه‌ی عمق</span>
+        THE DIVE PLAN <span className="tag">FROM <bdi>نقشه‌ی عمق</bdi></span>
       </p>
-      <h2 className="section-title">Four phases, one direction</h2>
+      <h2 className="section-title">{roadmap.length} phases, one direction</h2>
       <p className="section-lede">The route this site is narrating, phase by phase.</p>
       <div className="roadmap-list">
         {roadmap.map((phase, i) => (
-          <div className={`r-node ${phase.status}`} key={phase.title}>
+          <div className={`r-node ${phase.status}`} key={phase.id}>
             <span className="r-index">{String(i + 1).padStart(2, "0")}</span>
             <div>
               <div className="r-title">
@@ -28,6 +28,8 @@ export function Roadmap() {
                   fill="none"
                   stroke="currentColor"
                   strokeWidth={1.6}
+                  aria-hidden="true"
+                  focusable="false"
                   dangerouslySetInnerHTML={{ __html: PHASE_ICON_PATHS[phase.icon] }}
                 />
                 {phase.title}
@@ -38,8 +40,6 @@ export function Roadmap() {
           </div>
         ))}
       </div>
-      {/* eslint-disable-next-line react/jsx-no-comment-textnodes -- intentional "// caption" design text, not a stray comment */}
-      <p className="roadmap-note">// phases mapped from نقشه‌ی عمق — swap in your real wording if it differs.</p>
     </section>
   );
 }

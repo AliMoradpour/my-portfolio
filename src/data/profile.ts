@@ -11,7 +11,7 @@ export const profile = {
     titleLine1Highlight: "what you see.",
     titleLine2Plain: "I'm learning ",
     titleLine2Highlight: "what protects it.",
-    sub: "Ali Moradpour — React & Next.js developer in Tehran, final-semester CS student, working down through the stack toward Security Engineering & Adversarial ML.",
+    sub: "Ali Moradpour — React & Next.js developer in Tehran, CS student, working down through the stack toward Security Engineering & Adversarial ML.",
   },
 
   about: {
@@ -25,16 +25,16 @@ export const profile = {
     facts: [
       { label: "BASED IN", value: "Tehran, Iran" },
       { label: "CORE STACK", value: "React · Next.js · TypeScript" },
-      { label: "CURRENTLY", value: "SQL → NestJS → Security" },
-      { label: "FOCUS", value: "Security Engineering & Networks" },
+      { label: "NOW LEARNING", value: "NestJS → Network & Security" },
+      { label: "GOAL", value: "AI Engineering & Security" },
     ],
   },
 
   stats: [
-    { count: 9, label: "PROJECTS BUILT" },
+    { count: 15, label: "PROJECTS BUILT" },
     { count: 2019, label: "CODING SINCE" },
-    { count: 4, label: "PHASES ON THE ROADMAP" },
-    { count: 1, label: "FINAL SEMESTER, CS DEGREE" },
+    { count: 6, label: "PHASES ON THE ROADMAP" },
+    { count: 1, label: "M.SC. GOAL: SECURITY ENGINEERING, GERMANY" },
   ],
 
   statement: {
@@ -45,10 +45,22 @@ export const profile = {
   contact: {
     title: "Let's talk — about frontend, backend, or the layer in between.",
     links: [
-      { label: "GITHUB", href: "https://github.com/AliMoradpour", external: true },
-      { label: "CURRENT SITE", href: "https://alimoradpour.vercel.app", external: true },
-      // update this once you have a real address — kept visible as a TODO on purpose
-      { label: "EMAIL", href: "mailto:your@email.com", external: false, note: "// add real address" },
+      {
+        label: "GITHUB",
+        href: "https://github.com/AliMoradpour",
+        external: true,
+      },
+      {
+        label: "CURRENT SITE",
+        href: "https://alimoradpour.ir",
+        external: true,
+      },
+      {
+        label: "EMAIL",
+        href: "mailto:itsalimoradpoor@email.com",
+        external: false,
+        note: "// Contact me!",
+      },
     ],
   },
 
