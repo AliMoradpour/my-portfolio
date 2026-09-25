@@ -39,7 +39,7 @@ export const profile = {
 
   statement: {
     // {hl}...{/hl} marks the highlighted spans
-    text: "{hl}Nine{/hl} projects built. {hl}One{/hl} still being dug — the first real backend, going in on purpose.",
+    text: "{hl}Frontend{/hl}: done and shipped. {hl}Backend{/hl}: going deep. {hl}AI Engineering{/hl}: next stop — already bracing for it.",
   },
 
   contact: {
