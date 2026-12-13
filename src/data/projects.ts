@@ -6,8 +6,8 @@ export type Project = {
   badge: string;
   badgeVariant?: "default" | "accent";
   stack: string[];
-  href: string;
-  commit: string;
+  href?: string;
+  commit?: string;
   year: string;
   /** two gradient stops used for the card's placeholder frame */
   colorFrom: string;
@@ -17,6 +17,28 @@ export type Project = {
 // Add a new project by copying one of these objects. `commit` is decorative
 // (a nod to it being a real shipped/tracked project) — put anything you like.
 export const projects: Project[] = [
+  {
+    name: "Tosof",
+    faName: "توساف",
+    desc: "Built the frontend and backend for the new version of the Tosof platform, including course pages, a blog, and tools for managing content and downloads.",
+    badge: "FULLSTACK",
+    badgeVariant: "accent",
+    stack: ["Next.js", "TypeScript", "NestJS", "Prisma"],
+    year: "2026",
+    colorFrom: "#3a1c26",
+    colorTo: "#1a0b11",
+  },
+  {
+    name: "Rudi",
+    faName: "رودی",
+    desc: "Built a mobile-first web app, an admin dashboard, and the backend API that powers both.",
+    badge: "FULLSTACK",
+    badgeVariant: "accent",
+    stack: ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Prisma"],
+    year: "2026",
+    colorFrom: "#15383d",
+    colorTo: "#0a1926",
+  },
   {
     name: "CaseCobra",
     desc: "Full-Stack Custom Phone Case Store",
@@ -102,18 +124,6 @@ export const projects: Project[] = [
     year: "2026",
     colorFrom: "#3a1c1c",
     colorTo: "#352c02",
-  },
-  {
-    name: "Tosof",
-    faName: "توساف",
-    desc: "A React frontend build.",
-    badge: "FRONTEND",
-    stack: ["Next.js", "TypeScript", "GSAP"],
-    href: "https://github.com/AliMoradpour",
-    commit: "2d8e4f9",
-    year: "2025",
-    colorFrom: "#3a1c26",
-    colorTo: "#1a0b11",
   },
   {
     name: "Ecommerce Backend",
