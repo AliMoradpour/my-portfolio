@@ -7,9 +7,9 @@ export function ProjectsGallery() {
       <p className="layer-eyebrow">
         ARTIFACTS RECOVERED <span className="tag">FROM EVERY LAYER</span>
       </p>
-      <h2 className="section-title">Things I&rsquo;ve actually shipped</h2>
+      <h2 className="section-title">Selected projects</h2>
       <p className="section-lede">
-        Scroll to move sideways through the projects — the deepest two are still being dug.
+        Scroll to explore frontend, backend, and full-stack work.
       </p>
       <div className="projects-viewport">
         <div className="projects-track" id="projectsTrack">
@@ -34,7 +34,7 @@ export function ProjectsGallery() {
                   <span />
                 </div>
                 <span className="commit">
-                  {p.commit} · {p.year}
+                  {p.commit ? `${p.commit} · ` : ""}{p.year}
                 </span>
               </div>
               <span
@@ -68,10 +68,12 @@ export function ProjectsGallery() {
                   </span>
                 ))}
               </div>
-              <a className="p-link" href={p.href} target="_blank" rel="noopener noreferrer">
-                <span>View source</span>
-                <span>↗</span>
-              </a>
+              {p.href && (
+                <a className="p-link" href={p.href} target="_blank" rel="noopener noreferrer">
+                  <span>View source</span>
+                  <span>↗</span>
+                </a>
+              )}
             </article>
           ))}
         </div>
